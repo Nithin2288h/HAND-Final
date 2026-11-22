@@ -1,0 +1,117 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+**/.dart_tool/
+.flutter-plugins-dependencies
+**/.flutter-plugins-dependencies
+**/.flutter-plugins
+.pub-cache/
+.pub/
+/build/
+**/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Python Virtual Environments & Caches
+.venv/
+venv/
+ENV/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Node dependencies
+node_modules/
+
+# Firebase Service Account Credentials (NEVER commit!)
+*firebase*adminsdk*.json
+*service*account*.json
+backend/config/*.json
+
+# Environment variables & secrets (NEVER commit!)
+.env
+.env.*
+*.env
+**/.env
+**/.env.*
+!**/.env.example
+
+# SQLite Database files, WAL, and SHM journals (NEVER commit!)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+**/*.db
+**/*.db-shm
+**/*.db-wal
+**/*.sqlite
+**/*.sqlite3
+
+# Maven & Java build artifacts
+target/
+**/target/
+*.jar
+*.war
+
+# Android signing keys & machine-specific properties
+*.jks
+*.keystore
+key.properties
+**/key.properties
+local.properties
+**/local.properties
+
+# Local temporary files, scrap outputs & media tests
+extracted_apk/
+audit_keywords_found.txt
+test_report.md
+make_this_video_mobile_phone_c.mp4
+pacman_game.py
+=
+test_cutout.png
+test_transparent.png
+phone_screen.png
+perfect_bell.png
+bell_mono.png
+bell_master.png
+
+# Lint and analyzer output text dumps
+frontend/*.txt
+

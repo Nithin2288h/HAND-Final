@@ -1,0 +1,6 @@
+Disaster,Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,PR_AUC
+Flood,Random Forest (Imbalanced),1.0,1.0,1.0,1.0,1.0,1.0
+Cyclone,Random Forest (Imbalanced),1.0,1.0,1.0,1.0,1.0,1.0
+Fire,Gradient Boosting (Imbalanced),0.984,0.9447513812154696,0.8860103626943006,0.9144385026737968,0.9977892536508856,0.9767503559842747
+Landslide,Random Forest (Imbalanced),1.0,1.0,1.0,1.0,1.0,1.0
+Drought,Gradient Boosting (Imbalanced),0.9565,0.9186046511627907,0.683982683982684,0.7841191066997518,0.9889315508309291,0.9259209442526788

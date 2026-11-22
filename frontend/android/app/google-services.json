@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "721692433516",
+    "project_id": "hand-656a7",
+    "storage_bucket": "hand-656a7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721692433516:android:c497caf1b26fe496764c49",
+        "android_client_info": {
+          "package_name": "com.reliefsync.reliefsync_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkHwZRoXdgRNqd6TY3IW1URPV8k_GTdBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

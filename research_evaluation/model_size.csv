@@ -1,0 +1,6 @@
+Model Filename,Size (KB),Size (MB)
+best_model_flood.joblib,799.84 KB,0.78 MB
+best_model_cyclone.joblib,1164.21 KB,1.14 MB
+best_model_fire.joblib,135.90 KB,0.13 MB
+best_model_landslide.joblib,660.15 KB,0.64 MB
+best_model_drought.joblib,133.65 KB,0.13 MB

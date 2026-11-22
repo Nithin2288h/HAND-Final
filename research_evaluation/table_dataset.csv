@@ -1,0 +1,25 @@
+Metric,Value
+Total Samples,2000
+Number of Features,18
+Feature Names,latitude; longitude; temperature; humidity; rainfall; wind_speed; pressure; month; season_summer; season_monsoon; season_winter; season_autumn; rainfall_sum_3d; rainfall_sum_7d; pressure_change_24h; temperature_trend_3d; elevation; slope
+Missing Values Total,0
+Flood Positive Samples,142
+Flood Negative Samples,1858
+Flood Positive Percentage,7.10%
+Flood Imbalance Ratio,13.08:1
+Cyclone Positive Samples,153
+Cyclone Negative Samples,1847
+Cyclone Positive Percentage,7.65%
+Cyclone Imbalance Ratio,12.07:1
+Fire Positive Samples,193
+Fire Negative Samples,1807
+Fire Positive Percentage,9.65%
+Fire Imbalance Ratio,9.36:1
+Landslide Positive Samples,81
+Landslide Negative Samples,1919
+Landslide Positive Percentage,4.05%
+Landslide Imbalance Ratio,23.69:1
+Drought Positive Samples,231
+Drought Negative Samples,1769
+Drought Positive Percentage,11.55%
+Drought Imbalance Ratio,7.66:1

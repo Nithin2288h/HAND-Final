@@ -1,0 +1,6 @@
+Disaster,Positive_Samples,Negative_Samples,Positive_Percentage,Negative_Percentage,Imbalance_Ratio
+Flood,142,1858,7.10%,92.90%,13.08:1
+Cyclone,153,1847,7.65%,92.35%,12.07:1
+Fire,193,1807,9.65%,90.35%,9.36:1
+Landslide,81,1919,4.05%,95.95%,23.69:1
+Drought,231,1769,11.55%,88.45%,7.66:1

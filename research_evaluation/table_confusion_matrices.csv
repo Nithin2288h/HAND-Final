@@ -1,0 +1,6 @@
+Disaster,True_Negative,False_Positive,False_Negative,True_Positive
+Flood,1858,0,0,142
+Cyclone,1847,0,0,153
+Fire,1797,10,22,171
+Landslide,1919,0,0,81
+Drought,1755,14,73,158
